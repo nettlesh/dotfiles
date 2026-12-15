@@ -53,7 +53,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     container:
-      image: archlinux:base@sha256:52dfbd5afb23a220d5ee92dafcb4c788d96c026ed04179890c23adef4c897fa0
+      image: archlinux:base@sha256:41533ff3bb032b592d715e3b9cb77853bb2135778af096eb618cec6e80eac08c
     defaults:
       run:
         shell: bash
